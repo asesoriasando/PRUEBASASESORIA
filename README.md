@@ -17,7 +17,7 @@ Abre `index.html` en el navegador.
 1. **Nombre y logo**: busca `Asesoría Integral` en `index.html` y cámbialo por el nombre real.
 2. **Datos de contacto**: dirección, teléfono, email y horario en la sección `#contacto`, y `CONTACT_EMAIL` en `script.js`.
 3. **Cifras** de la sección "Nosotros" (años, clientes…): ajústalas a los datos reales.
-4. **Colores**: `--brand` y `--accent` en `styles.css`.
+4. **Colores y letra**: `--brand` (negro), `--accent` (gris) y `--font` (Verdana) en `styles.css`.
 5. **Formulario**: por defecto abre el correo del visitante. Para recibir los mensajes directamente, crea un formulario gratuito en Formspree y pega el endpoint en `FORM_ENDPOINT` (`script.js`).
 6. **Textos legales**: enlaza en el pie el aviso legal, la política de privacidad y la de cookies (obligatorios en España: LSSI y RGPD).
 
